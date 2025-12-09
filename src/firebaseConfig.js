@@ -1,11 +1,10 @@
 // src/firebaseConfig.js
 export const firebaseConfig = {
-  apiKey: "AIzaSyAOktTKuxdVVNyFHU5_b4aLP3VsenAK2qQ",
-  authDomain: "chat-app-cloud-f4485.firebaseapp.com",
-  projectId: "chat-app-cloud-f4485",
-  storageBucket: "chat-app-cloud-f4485.firebasestorage.app",
-  messagingSenderId: "658459755170",
-  appId: "1:658459755170:web:b9f05ec55424b62616cdfb",
-  measurementId: "G-6Z7KDCEL4W",
-  databaseURL: "https://chat-app-cloud-f4485.firebaseio.com"
-}
+  apiKey: "AIzaSyD0R_P0n92ENBnjInGNciZNUFh91FMgak8",
+  authDomain: "cey350934.firebaseapp.com",
+  projectId: "cey350934",
+  storageBucket: "cey350934.firebasestorage.app",
+  messagingSenderId: "568974232816",
+  appId: "1:568974232816:web:1bb6c1bfe564ded2c48635",
+  measurementId: "G-M1WELM5E0V"
+};
